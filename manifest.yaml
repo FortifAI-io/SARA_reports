@@ -188,4 +188,4 @@ reports:
     component_key: kuber-procurement-cost-optimisation-acme
     level: procurement
     priority: 2
-    active: true
+    active: false
