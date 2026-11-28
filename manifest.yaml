@@ -41,8 +41,7 @@ reports:
 
 ############## Audit
   - file: Argus_Investigation_Agent.html
-    title: Internal Investigation Pipeline
-    subtitle: Internal Investigation
+    title: Internal Investigation
     component_key: Argus_Investigation_Agent
     level: audit
     priority: 1
@@ -50,8 +49,7 @@ reports:
 
   - file: Vigil_Comprehensive.html
   # report_master.id 20
-    title: "Continuous Audit Risk Monitoring (CAM)"
-    subtitle: Continuous Audit Risk Monitoring
+    title: Continuous Audit Risk Monitoring
     component_key: vigil-audit-report
     level: audit
     priority: 2
@@ -76,7 +74,7 @@ reports:
     active: false
 
   - file: FCPA_PROC0460_Module_v9.html
-    title: Anti-Bribery Monitoring
+    title: Anti-Bribery & Corruption
     component_key: proc0460-bc-report-ui-v4
     subtitle: Third-Party & ABAC Compliance
     level: compliance
@@ -84,7 +82,7 @@ reports:
     active: true
     
   - file: D7-custos-v2.html
-    title: Counterparty Risk & Screening
+    title: Counterparty Risk Monitoring
     component_key: d7-custos-v2
     subtitle: Entity Due Diligence & Watchlists
     level: compliance
@@ -108,9 +106,8 @@ reports:
     active: true
 
   - file: Moneta_Working_Capital_Command_Centre.html
-    title: Working Capital OPtimisation
+    title: Working Capital Optimisation
     component_key: Moneta_Working_Capital_Command_Centre
-    subtitle: Cash Conversion & DPO/DSO
     level: finance
     priority: 1
     active: true
@@ -130,7 +127,7 @@ reports:
     subtitle: Revenue Leakage
     level: finance
     priority: 4
-    active: true
+    active: false
     
 # Retire legacy Finance CFO Report (report_master.id 12) — replaced by Moneta
   - file: Moneta_Working_Capital_Command_Centre.html
@@ -180,12 +177,4 @@ reports:
     component_key: tender-bid-integrity-holcim
     subtitle: Pre-Award Bid Integrity
     level: cross
-    active: false
-
-  - file: Kuber-Procurement-Cost-Optimisation-Acme-v2.html
-    title: "Procurement Cost Optimisation (Acme Inc.)"
-    subtitle: "US Precision Manufacturing - $452.48M Spend"
-    component_key: kuber-procurement-cost-optimisation-acme
-    level: procurement
-    priority: 2
     active: false
