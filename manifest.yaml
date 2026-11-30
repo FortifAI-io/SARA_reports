@@ -14,6 +14,14 @@ reports:
     priority: 1
     active: true
 
+  - file: Kuber-Procurement-Cost-Optimisation-Acme-v2.html
+    title: Cost Optimisation (Acme US Holdings)
+    component_key: kuber-procurement-cost-optimisation-acme
+    subtitle: US Precision Manufacturing - $53.03M Spend
+    level: procurement
+    priority: 2
+    active: true
+
   - file: Procurement-Leakage-v3.html
     title: Procurement Leakage
     component_key: AEWAC-procurement-risk-monitoring
