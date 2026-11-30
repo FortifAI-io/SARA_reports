@@ -14,10 +14,10 @@ reports:
     priority: 1
     active: true
 
-  - file: AEWAC-procurement-risk-monitoring-v2.html
-    title: Cost Leakges
+  - file: Procurement-Leakage-v3.html
+    title: Procurement Leakage
     component_key: AEWAC-procurement-risk-monitoring
-    subtitle: PO & Rate Variance Control
+    subtitle: Spend & Rate Variance Control
     level: procurement
     priority: 2
     active: true
